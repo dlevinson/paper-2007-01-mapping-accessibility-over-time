@@ -1,0 +1,45 @@
+workbook,sheet,max_row,max_column
+data/accessibility_workbooks/modernized_xlsx/Filtered/All_summary.xlsx,gravity,25,12
+data/accessibility_workbooks/modernized_xlsx/Filtered/All_summary.xlsx,20 Min,22,13
+data/accessibility_workbooks/modernized_xlsx/Filtered/All_summary.xlsx,correlations,48,19
+data/accessibility_workbooks/modernized_xlsx/Filtered/All_summary.xlsx,Sheet3,1,1
+data/accessibility_workbooks/modernized_xlsx/Filtered/TBIACC00.xlsx,Gravity 00,23,9
+data/accessibility_workbooks/modernized_xlsx/Filtered/TBIACC00.xlsx,correlation gravity,8,8
+data/accessibility_workbooks/modernized_xlsx/Filtered/TBIACC00.xlsx,Sheet4,23,9
+data/accessibility_workbooks/modernized_xlsx/Filtered/TBIACC00.xlsx,Sheet5,8,8
+data/accessibility_workbooks/modernized_xlsx/Filtered/TBIACC00.xlsx,Sheet1,2324,46
+data/accessibility_workbooks/modernized_xlsx/Filtered/TBIACC00.xlsx,TBIACC00,2429,24
+data/accessibility_workbooks/modernized_xlsx/Filtered/TBIACC90.xlsx,Correlation_gravity,8,8
+data/accessibility_workbooks/modernized_xlsx/Filtered/TBIACC90.xlsx,gravity,31,9
+data/accessibility_workbooks/modernized_xlsx/Filtered/TBIACC90.xlsx,20 Min,27,9
+data/accessibility_workbooks/modernized_xlsx/Filtered/TBIACC90.xlsx,correlation 20 min,8,8
+data/accessibility_workbooks/modernized_xlsx/Filtered/TBIACC90.xlsx,Sheet1,7017,40
+data/accessibility_workbooks/modernized_xlsx/Filtered/TBIACC90.xlsx,TBIACC90,7335,20
+data/accessibility_workbooks/modernized_xlsx/Filtered2/All_summary.xlsx,gravity old and new,54,12
+data/accessibility_workbooks/modernized_xlsx/Filtered2/All_summary.xlsx,10 Min,18,10
+data/accessibility_workbooks/modernized_xlsx/Filtered2/All_summary.xlsx,20 Min,22,13
+data/accessibility_workbooks/modernized_xlsx/Filtered2/All_summary.xlsx,Correlations_ALL,40,16
+data/accessibility_workbooks/modernized_xlsx/Filtered2/All_summary.xlsx,correlations,48,19
+data/accessibility_workbooks/modernized_xlsx/Filtered2/All_summary.xlsx,20Min_all_90dummy,24,9
+data/accessibility_workbooks/modernized_xlsx/Filtered2/All_summary.xlsx,gravity_all90dummy_best,24,13
+data/accessibility_workbooks/modernized_xlsx/Filtered2/All_summary.xlsx,10Min_all90Dummy,24,9
+data/accessibility_workbooks/modernized_xlsx/Filtered2/All_summary.xlsx,garvity_new_calculation_90dummy,29,9
+data/accessibility_workbooks/modernized_xlsx/Filtered2/All_summary.xlsx,Pooled_old_correlation,13,13
+data/accessibility_workbooks/modernized_xlsx/Filtered2/All_summary.xlsx,Pooled_correlation_new,17,17
+data/accessibility_workbooks/modernized_xlsx/Filtered2/All_summary.xlsx,Sheet3,9655,32
+data/accessibility_workbooks/modernized_xlsx/Filtered2/TBIACC00.xlsx,Sheet2,23,9
+data/accessibility_workbooks/modernized_xlsx/Filtered2/TBIACC00.xlsx,Sheet3,16,16
+data/accessibility_workbooks/modernized_xlsx/Filtered2/TBIACC00.xlsx,Sheet4,23,9
+data/accessibility_workbooks/modernized_xlsx/Filtered2/TBIACC00.xlsx,Sheet1,2321,48
+data/accessibility_workbooks/modernized_xlsx/Filtered2/TBIACC00.xlsx,TBIACC00,2429,28
+data/accessibility_workbooks/modernized_xlsx/Filtered2/TBIACC90.xlsx,20 Min,23,9
+data/accessibility_workbooks/modernized_xlsx/Filtered2/TBIACC90.xlsx,gravity,23,9
+data/accessibility_workbooks/modernized_xlsx/Filtered2/TBIACC90.xlsx,10 Min,23,9
+data/accessibility_workbooks/modernized_xlsx/Filtered2/TBIACC90.xlsx,Sheet5,16,16
+data/accessibility_workbooks/modernized_xlsx/Filtered2/TBIACC90.xlsx,TBIACC90,7335,47
+data/accessibility_workbooks/modernized_xlsx/summary/Summary2.xlsx,Sheet1,64,11
+data/accessibility_workbooks/modernized_xlsx/summary/Summary2.xlsx,Sheet2,1,1
+data/accessibility_workbooks/modernized_xlsx/summary/Summary2.xlsx,Sheet3,1,1
+data/accessibility_workbooks/modernized_xlsx/summary/regression_summary.xlsx,Sheet1,27,6
+data/accessibility_workbooks/modernized_xlsx/summary/regression_summary.xlsx,Sheet2,1,1
+data/accessibility_workbooks/modernized_xlsx/summary/regression_summary.xlsx,Sheet3,1,1
