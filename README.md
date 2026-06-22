@@ -1,5 +1,9 @@
 # Mapping Accessibility Over Time
 
+## Contribution
+
+This paper demonstrates how longitudinal accessibility mapping can reveal regional transport performance that congestion measures miss. Comparing automobile and public-transport access in Minneapolis–Saint Paul from 1990 to 2000, it finds broadly rising car accessibility alongside declining transit accessibility and establishes accessibility as a useful monitoring tool for integrated land-use and transport planning.
+
 ## Bibliographic Information
 
 - Row ID: `paper-2007-01`
